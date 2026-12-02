@@ -1,0 +1,8 @@
+target/
+dados/
+*.sqlite
+*.sqlite-*
+*.log
+.idea/
+.vscode/
+.DS_Store
